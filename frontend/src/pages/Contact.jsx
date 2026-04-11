@@ -44,7 +44,7 @@ const stepVariants = {
 function InputField({ label, error, ...props }) {
   return (
     <div>
-      <label className="block text-[#94a3b8] text-xs font-semibold uppercase tracking-widest mb-2">
+      <label className="block text-[#6B7280] text-xs font-semibold uppercase tracking-widest mb-2">
         {label}
       </label>
       <input
@@ -52,7 +52,7 @@ function InputField({ label, error, ...props }) {
         className={`input-field ${error ? "error" : ""}`}
       />
       {error && (
-        <p className="mt-1.5 text-red-400 text-xs">{error}</p>
+        <p className="mt-1.5 text-red-500 text-xs">{error}</p>
       )}
     </div>
   );
@@ -61,7 +61,7 @@ function InputField({ label, error, ...props }) {
 function TextareaField({ label, error, ...props }) {
   return (
     <div>
-      <label className="block text-[#94a3b8] text-xs font-semibold uppercase tracking-widest mb-2">
+      <label className="block text-[#6B7280] text-xs font-semibold uppercase tracking-widest mb-2">
         {label}
       </label>
       <textarea
@@ -71,7 +71,7 @@ function TextareaField({ label, error, ...props }) {
         style={{ minHeight: 120 }}
       />
       {error && (
-        <p className="mt-1.5 text-red-400 text-xs">{error}</p>
+        <p className="mt-1.5 text-red-500 text-xs">{error}</p>
       )}
     </div>
   );
@@ -169,7 +169,7 @@ export default function Contact() {
   const progressPercent = (step / 3) * 100;
 
   return (
-    <div className="bg-[#0a0f1e] min-h-screen">
+    <div className="bg-white min-h-screen">
       <div className="container-custom pt-28 pb-20">
         {/* Page Header */}
         <motion.div
@@ -181,10 +181,10 @@ export default function Contact() {
           <span className="badge badge-gold mb-4 inline-block">
             Pitch Submission
           </span>
-          <h1 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9] mb-4">
+          <h1 className="text-4xl sm:text-5xl font-bold text-[#111827] mb-4">
             Submit Your <span className="text-gradient-gold">Pitch</span>
           </h1>
-          <p className="text-[#94a3b8] text-lg max-w-xl">
+          <p className="text-[#6B7280] text-lg max-w-xl">
             Tell us about your startup. We review every submission and respond
             within 7 business days.
           </p>
@@ -208,13 +208,13 @@ export default function Contact() {
                 >
                   <CheckCircle
                     size={56}
-                    className="text-emerald-400 mx-auto mb-6"
+                    className="text-emerald-500 mx-auto mb-6"
                   />
                 </motion.div>
-                <h2 className="text-2xl font-bold text-[#f1f5f9] mb-3">
+                <h2 className="text-2xl font-bold text-[#111827] mb-3">
                   Pitch Received!
                 </h2>
-                <p className="text-[#94a3b8] max-w-sm mx-auto">
+                <p className="text-[#6B7280] max-w-sm mx-auto">
                   Thank you for submitting your startup pitch. We'll review
                   your submission and be in touch within 7 business days.
                 </p>
@@ -223,7 +223,7 @@ export default function Contact() {
               <div className="card-premium">
                 {/* Progress Bar */}
                 <div className="mb-8">
-                  <div className="flex justify-between text-xs text-[#64748b] mb-2">
+                  <div className="flex justify-between text-xs text-[#9CA3AF] mb-2">
                     <span>Step {step} of 3</span>
                     <span>
                       {step === 1
@@ -233,7 +233,7 @@ export default function Contact() {
                         : "Pitch Details"}
                     </span>
                   </div>
-                  <div className="h-1.5 bg-[#1a2236] rounded-full overflow-hidden">
+                  <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
                     <motion.div
                       className="h-full bg-gradient-to-r from-[#d4af37] to-[#f0d060] rounded-full"
                       initial={false}
@@ -255,7 +255,7 @@ export default function Contact() {
                       transition={{ duration: 0.3, ease: "easeOut" }}
                       className="space-y-5"
                     >
-                      <h3 className="text-[#f1f5f9] font-semibold text-lg mb-6">
+                      <h3 className="text-[#111827] font-semibold text-lg mb-6">
                         Tell us about yourself
                       </h3>
                       <InputField
@@ -304,7 +304,7 @@ export default function Contact() {
                       transition={{ duration: 0.3, ease: "easeOut" }}
                       className="space-y-5"
                     >
-                      <h3 className="text-[#f1f5f9] font-semibold text-lg mb-6">
+                      <h3 className="text-[#111827] font-semibold text-lg mb-6">
                         About your company
                       </h3>
                       <InputField
@@ -317,7 +317,7 @@ export default function Contact() {
                       />
                       {/* Sector Select */}
                       <div>
-                        <label className="block text-[#94a3b8] text-xs font-semibold uppercase tracking-widest mb-2">
+                        <label className="block text-[#6B7280] text-xs font-semibold uppercase tracking-widest mb-2">
                           Sector
                         </label>
                         <div className="relative">
@@ -332,22 +332,18 @@ export default function Contact() {
                               Select a sector...
                             </option>
                             {SECTORS.map((s) => (
-                              <option
-                                key={s}
-                                value={s}
-                                className="bg-[#1a2236] text-[#f1f5f9]"
-                              >
+                              <option key={s} value={s}>
                                 {s}
                               </option>
                             ))}
                           </select>
                           <ChevronDown
                             size={16}
-                            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#64748b] pointer-events-none"
+                            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#9CA3AF] pointer-events-none"
                           />
                         </div>
                         {errors.sector && (
-                          <p className="mt-1.5 text-red-400 text-xs">
+                          <p className="mt-1.5 text-red-500 text-xs">
                             {errors.sector}
                           </p>
                         )}
@@ -356,7 +352,7 @@ export default function Contact() {
                       <div className="flex gap-3 pt-2">
                         <button
                           onClick={handleBack}
-                          className="btn-ghost flex-1 justify-center border border-white/10"
+                          className="btn-ghost flex-1 justify-center border border-gray-200"
                         >
                           <ArrowLeft size={15} />
                           Back
@@ -384,7 +380,7 @@ export default function Contact() {
                       transition={{ duration: 0.3, ease: "easeOut" }}
                       className="space-y-5"
                     >
-                      <h3 className="text-[#f1f5f9] font-semibold text-lg mb-6">
+                      <h3 className="text-[#111827] font-semibold text-lg mb-6">
                         Your pitch
                       </h3>
                       <TextareaField
@@ -411,7 +407,7 @@ export default function Contact() {
                       />
 
                       {submissionError && (
-                        <div className="p-4 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-sm">
+                        <div className="p-4 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm">
                           {submissionError}
                         </div>
                       )}
@@ -420,7 +416,7 @@ export default function Contact() {
                         <button
                           onClick={handleBack}
                           disabled={isSubmitting}
-                          className="btn-ghost flex-1 justify-center border border-white/10 disabled:opacity-50"
+                          className="btn-ghost flex-1 justify-center border border-gray-200 disabled:opacity-50"
                         >
                           <ArrowLeft size={15} />
                           Back
@@ -455,13 +451,13 @@ export default function Contact() {
           {/* ===== RIGHT: MAP + INFO ===== */}
           <div className="hidden lg:block space-y-6">
             {/* Google Maps Embed */}
-            <div className="rounded-2xl overflow-hidden border border-white/[0.06] h-64">
+            <div className="rounded-2xl overflow-hidden border border-[#E5E7EB] h-64">
               <iframe
                 title="TR Capital Office Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.674!2d77.2090!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzUwLjAiTiA3N8KwMTInMzIuNCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
-                style={{ border: 0, filter: "invert(0.9) hue-rotate(180deg)" }}
+                style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -470,10 +466,10 @@ export default function Contact() {
 
             {/* Info Card */}
             <div className="card-premium space-y-5">
-              <h3 className="text-[#f1f5f9] font-semibold text-lg mb-1">
+              <h3 className="text-[#111827] font-semibold text-lg mb-1">
                 Get in Touch
               </h3>
-              <p className="text-[#94a3b8] text-sm leading-relaxed">
+              <p className="text-[#6B7280] text-sm leading-relaxed">
                 Prefer to reach out directly? We're always open to founder
                 conversations. Drop us an email or connect on LinkedIn.
               </p>
@@ -484,10 +480,10 @@ export default function Contact() {
                     <MapPin size={16} className="text-[#d4af37]" />
                   </div>
                   <div>
-                    <p className="text-[#94a3b8] text-sm font-medium mb-0.5">
+                    <p className="text-[#111827] text-sm font-medium mb-0.5">
                       Office
                     </p>
-                    <p className="text-[#64748b] text-sm">
+                    <p className="text-[#9CA3AF] text-sm">
                       New Delhi, India
                     </p>
                   </div>
@@ -498,12 +494,12 @@ export default function Contact() {
                     <Mail size={16} className="text-[#d4af37]" />
                   </div>
                   <div>
-                    <p className="text-[#94a3b8] text-sm font-medium mb-0.5">
+                    <p className="text-[#111827] text-sm font-medium mb-0.5">
                       Email
                     </p>
                     <a
                       href="mailto:info@trcapital.in"
-                      className="text-[#64748b] text-sm hover:text-[#d4af37] transition-colors"
+                      className="text-[#9CA3AF] text-sm hover:text-[#d4af37] transition-colors"
                     >
                       info@trcapital.in
                     </a>
@@ -515,10 +511,10 @@ export default function Contact() {
                     <Phone size={16} className="text-[#d4af37]" />
                   </div>
                   <div>
-                    <p className="text-[#94a3b8] text-sm font-medium mb-0.5">
+                    <p className="text-[#111827] text-sm font-medium mb-0.5">
                       Response Time
                     </p>
-                    <p className="text-[#64748b] text-sm">
+                    <p className="text-[#9CA3AF] text-sm">
                       Within 7 business days
                     </p>
                   </div>

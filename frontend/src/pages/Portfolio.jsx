@@ -34,7 +34,7 @@ export default function Portfolio() {
       : portfolioData.filter((p) => p.sector === activeFilter);
 
   return (
-    <div className="bg-[#0a0f1e]">
+    <div className="bg-white">
       {/* Page Header */}
       <section className="relative min-h-[40vh] flex items-end hero-mesh pt-24 pb-12">
         <div className="container-custom">
@@ -46,10 +46,10 @@ export default function Portfolio() {
             <span className="badge badge-gold mb-5 inline-block">
               Portfolio
             </span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#f1f5f9] mb-4">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#111827] mb-4">
               Our <span className="text-gradient-gold">Portfolio</span>
             </h1>
-            <p className="text-[#94a3b8] text-lg max-w-xl">
+            <p className="text-[#6B7280] text-lg max-w-xl">
               Six companies. Six bets on founders who are redefining their
               industries. Each represents our highest-conviction view on where
               value will be created.
@@ -74,8 +74,8 @@ export default function Portfolio() {
                 onClick={() => setActiveFilter(sector)}
                 className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-150 flex-shrink-0 ${
                   activeFilter === sector
-                    ? "bg-[#d4af37] text-[#0a0f1e] font-semibold"
-                    : "border border-[rgba(13,148,136,0.4)] text-[#94a3b8] hover:border-[#d4af37] hover:text-[#d4af37]"
+                    ? "bg-[#d4af37] text-[#111827] font-semibold shadow-sm"
+                    : "border border-gray-200 text-[#6B7280] hover:border-[#d4af37] hover:text-[#d4af37] bg-white"
                 }`}
               >
                 {sector}
@@ -93,7 +93,7 @@ export default function Portfolio() {
                 exit={{ opacity: 0 }}
                 className="text-center py-20"
               >
-                <p className="text-[#94a3b8] text-lg mb-4">
+                <p className="text-[#6B7280] text-lg mb-4">
                   No companies found in this sector.
                 </p>
                 <button
@@ -128,18 +128,18 @@ export default function Portfolio() {
                     </div>
 
                     {/* Company Name */}
-                    <h3 className="text-[#f1f5f9] font-bold text-xl mb-2 group-hover:text-[#d4af37] transition-colors">
+                    <h3 className="text-[#111827] font-bold text-xl mb-2 group-hover:text-[#d4af37] transition-colors">
                       {company.name}
                     </h3>
 
                     {/* Description */}
-                    <p className="text-[#94a3b8] text-sm leading-relaxed flex-1 mb-6">
+                    <p className="text-[#6B7280] text-sm leading-relaxed flex-1 mb-6">
                       {company.description}
                     </p>
 
                     {/* Footer */}
-                    <div className="flex items-center justify-between pt-4 border-t border-white/[0.06]">
-                      <span className="text-[#64748b] text-xs">
+                    <div className="flex items-center justify-between pt-4 border-t border-gray-100">
+                      <span className="text-[#9CA3AF] text-xs">
                         {company.investedDate}
                       </span>
                       <div className="flex items-center gap-3">
@@ -148,7 +148,7 @@ export default function Portfolio() {
                             href={company.website}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#64748b] hover:text-[#94a3b8] transition-colors"
+                            className="text-[#9CA3AF] hover:text-[#6B7280] transition-colors"
                             aria-label={`Visit ${company.name}`}
                             onClick={(e) => e.stopPropagation()}
                           >

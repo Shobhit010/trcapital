@@ -62,12 +62,12 @@ export default function Home() {
   const latestInsights = insightsData.slice(0, 3);
 
   return (
-    <div className="bg-[#0a0f1e]">
+    <div className="bg-white">
       {/* ===== HERO SECTION ===== */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden hero-mesh">
         <Spotlight
           className="-top-40 left-0 md:left-60 md:-top-20"
-          fill="rgba(212,175,55,0.12)"
+          fill="rgba(212,175,55,0.08)"
         />
 
         <div className="container-custom relative z-10 pt-24 pb-20 text-center">
@@ -84,7 +84,7 @@ export default function Home() {
 
             <motion.h1
               variants={itemVariants}
-              className="text-4xl sm:text-5xl lg:text-[72px] font-extrabold leading-[1.05] tracking-tight mb-6"
+              className="text-4xl sm:text-5xl lg:text-[72px] font-extrabold leading-[1.05] tracking-tight mb-6 text-[#111827]"
             >
               Capital for{" "}
               <span className="text-gradient-gold">Builders</span>
@@ -93,7 +93,7 @@ export default function Home() {
 
             <motion.p
               variants={itemVariants}
-              className="text-[#94a3b8] text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed mb-10"
+              className="text-[#6B7280] text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed mb-10"
             >
               TR Capital backs early-stage founders in EdTech, Fintech, B2B
               SaaS, and Deep Tech — providing capital, conviction, and the
@@ -131,7 +131,7 @@ export default function Home() {
                   <div className="text-2xl sm:text-3xl font-bold text-gradient-gold">
                     {stat.value}
                   </div>
-                  <div className="text-[#64748b] text-xs sm:text-sm mt-1">
+                  <div className="text-[#9CA3AF] text-xs sm:text-sm mt-1">
                     {stat.label}
                   </div>
                 </div>
@@ -146,14 +146,14 @@ export default function Home() {
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
         >
-          <div className="w-5 h-8 rounded-full border-2 border-white/20 flex items-start justify-center pt-1.5">
+          <div className="w-5 h-8 rounded-full border-2 border-gray-200 flex items-start justify-center pt-1.5">
             <div className="w-1 h-2 bg-[#d4af37] rounded-full" />
           </div>
         </motion.div>
       </section>
 
       {/* ===== VALUE PROPOSITIONS ===== */}
-      <section className="section-padding bg-[#0a0f1e]">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -165,7 +165,7 @@ export default function Home() {
             <p className="text-[#d4af37] text-sm font-semibold uppercase tracking-widest mb-3">
               Why Founders Choose Us
             </p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-[#f1f5f9]">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#111827]">
               Why Founders Choose TR Capital
             </h2>
           </motion.div>
@@ -188,10 +188,10 @@ export default function Home() {
                   <div className="w-12 h-12 rounded-xl bg-[rgba(212,175,55,0.1)] flex items-center justify-center mb-5 group-hover:bg-[rgba(212,175,55,0.15)] transition-colors">
                     <Icon size={22} className="text-[#d4af37]" />
                   </div>
-                  <h3 className="text-[#f1f5f9] font-semibold text-lg mb-3">
+                  <h3 className="text-[#111827] font-semibold text-lg mb-3">
                     {prop.title}
                   </h3>
-                  <p className="text-[#94a3b8] text-sm leading-relaxed">
+                  <p className="text-[#6B7280] text-sm leading-relaxed">
                     {prop.description}
                   </p>
                 </motion.div>
@@ -202,7 +202,7 @@ export default function Home() {
       </section>
 
       {/* ===== LATEST INSIGHTS ===== */}
-      <section className="section-padding bg-[#0f172a]">
+      <section className="section-padding bg-[#F8F9FB]">
         <div className="container-custom">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -215,13 +215,13 @@ export default function Home() {
               <p className="text-[#d4af37] text-sm font-semibold uppercase tracking-widest mb-3">
                 Research
               </p>
-              <h2 className="text-3xl sm:text-4xl font-bold text-[#f1f5f9]">
+              <h2 className="text-3xl sm:text-4xl font-bold text-[#111827]">
                 Latest Research
               </h2>
             </div>
             <Link
               to="/insights"
-              className="hidden sm:flex items-center gap-2 text-[#94a3b8] hover:text-[#d4af37] text-sm font-medium transition-colors group"
+              className="hidden sm:flex items-center gap-2 text-[#6B7280] hover:text-[#d4af37] text-sm font-medium transition-colors group"
             >
               View All
               <ArrowRight
@@ -262,13 +262,13 @@ export default function Home() {
                         {article.tag}
                       </span>
                     </div>
-                    <h3 className="text-[#f1f5f9] font-semibold text-base leading-snug mb-2 line-clamp-2 group-hover:text-[#d4af37] transition-colors">
+                    <h3 className="text-[#111827] font-semibold text-base leading-snug mb-2 line-clamp-2 group-hover:text-[#d4af37] transition-colors">
                       {article.title}
                     </h3>
-                    <p className="text-[#64748b] text-sm leading-relaxed line-clamp-2 mb-4">
+                    <p className="text-[#9CA3AF] text-sm leading-relaxed line-clamp-2 mb-4">
                       {article.excerpt}
                     </p>
-                    <div className="flex items-center gap-2 text-[#64748b] text-xs">
+                    <div className="flex items-center gap-2 text-[#9CA3AF] text-xs">
                       <span>{article.date}</span>
                       <span>·</span>
                       <span>{article.readTime}</span>
@@ -288,8 +288,8 @@ export default function Home() {
       </section>
 
       {/* ===== CTA SECTION ===== */}
-      <section className="section-padding bg-[#0a0f1e] relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-[rgba(212,175,55,0.04)] via-transparent to-[rgba(13,148,136,0.04)]" />
+      <section className="section-padding bg-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-[rgba(212,175,55,0.03)] via-transparent to-[rgba(13,148,136,0.03)]" />
         <div className="container-custom relative z-10 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -299,12 +299,12 @@ export default function Home() {
           >
             <Building2
               size={40}
-              className="text-[#d4af37] mx-auto mb-6 opacity-70"
+              className="text-[#d4af37] mx-auto mb-6 opacity-80"
             />
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#f1f5f9] mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] mb-4">
               Ready to Build the Future?
             </h2>
-            <p className="text-[#94a3b8] text-lg mb-10 max-w-xl mx-auto">
+            <p className="text-[#6B7280] text-lg mb-10 max-w-xl mx-auto">
               If you're building something extraordinary, we want to hear about
               it. Submit your pitch and we'll be in touch within 7 business
               days.

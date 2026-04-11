@@ -17,12 +17,12 @@ export default function PortfolioArticle() {
 
   if (!company) {
     return (
-      <div className="bg-[#0a0f1e] min-h-screen flex items-center justify-center">
+      <div className="bg-white min-h-screen flex items-center justify-center">
         <div className="text-center px-6">
-          <h1 className="text-3xl font-bold text-[#f1f5f9] mb-4">
+          <h1 className="text-3xl font-bold text-[#111827] mb-4">
             Company not found.
           </h1>
-          <p className="text-[#94a3b8] mb-8">
+          <p className="text-[#6B7280] mb-8">
             The portfolio company you're looking for doesn't exist or may have
             been removed.
           </p>
@@ -36,7 +36,7 @@ export default function PortfolioArticle() {
   }
 
   return (
-    <div className="bg-[#0a0f1e] min-h-screen">
+    <div className="bg-white min-h-screen">
       <div className="container-custom pt-28 pb-20">
         {/* Back Link */}
         <motion.div
@@ -46,7 +46,7 @@ export default function PortfolioArticle() {
         >
           <Link
             to="/portfolio"
-            className="inline-flex items-center gap-2 text-[#94a3b8] hover:text-[#d4af37] text-sm font-medium transition-colors mb-10 group"
+            className="inline-flex items-center gap-2 text-[#6B7280] hover:text-[#d4af37] text-sm font-medium transition-colors mb-10 group"
           >
             <ArrowLeft
               size={15}
@@ -70,11 +70,11 @@ export default function PortfolioArticle() {
               {company.sector}
             </span>
 
-            <h1 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9] mb-5 leading-tight">
+            <h1 className="text-4xl sm:text-5xl font-bold text-[#111827] mb-5 leading-tight">
               {company.name}
             </h1>
 
-            <div className="flex flex-wrap items-center gap-5 text-[#64748b] text-sm">
+            <div className="flex flex-wrap items-center gap-5 text-[#9CA3AF] text-sm">
               <div className="flex items-center gap-2">
                 <Calendar size={14} />
                 <span>Invested: {company.investedDate}</span>
@@ -84,7 +84,7 @@ export default function PortfolioArticle() {
                   href={company.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-[#14b8a6] hover:text-[#d4af37] transition-colors"
+                  className="flex items-center gap-2 text-[#0d9488] hover:text-[#d4af37] transition-colors"
                 >
                   <ExternalLink size={14} />
                   Visit Website
@@ -98,9 +98,9 @@ export default function PortfolioArticle() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="p-6 rounded-xl bg-[#111827] border-l-4 border-[#d4af37] mb-10"
+            className="p-6 rounded-xl bg-[#F8F9FB] border-l-4 border-[#d4af37] mb-10"
           >
-            <p className="text-[#94a3b8] text-base leading-relaxed italic">
+            <p className="text-[#4B5563] text-base leading-relaxed italic">
               {company.description}
             </p>
           </motion.div>
@@ -119,7 +119,7 @@ export default function PortfolioArticle() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-16 pt-10 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-6"
+            className="mt-16 pt-10 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-6"
           >
             <Link
               to="/portfolio"

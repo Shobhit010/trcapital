@@ -9,13 +9,13 @@
    TAILWIND v4 DESIGN TOKENS (@theme)
    ===================================================== */
 @theme {
-  /* Primary Backgrounds */
-  --color-primary: #0a0f1e;
-  --color-primary-light: #111827;
-  --color-surface: #1a2236;
-  --color-surface-hover: #1e2a42;
+  /* Primary Backgrounds — Light Theme */
+  --color-primary: #ffffff;
+  --color-primary-light: #F8F9FB;
+  --color-surface: #F3F4F6;
+  --color-surface-hover: #E9EAEC;
 
-  /* Accent — Gold */
+  /* Accent — Gold (brand color — unchanged) */
   --color-accent-gold: #d4af37;
   --color-accent-gold-light: #f0d060;
 
@@ -27,16 +27,16 @@
   --color-accent-violet: #7c3aed;
 
   /* Text */
-  --color-text-primary: #f1f5f9;
-  --color-text-secondary: #94a3b8;
-  --color-text-muted: #64748b;
-  --color-text-inverse: #0a0f1e;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-text-inverse: #ffffff;
 
   /* Backgrounds */
-  --color-bg-base: #0a0f1e;
-  --color-bg-card: #111827;
-  --color-bg-input: #1a2236;
-  --color-bg-muted: #0f172a;
+  --color-bg-base: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-input: #F9FAFB;
+  --color-bg-muted: #F8F9FB;
 
   /* Font Families */
   --font-sans: "Inter", "SF Pro Text", system-ui, -apple-system, sans-serif;
@@ -45,8 +45,7 @@
 }
 
 /* =====================================================
-   BASE STYLES — in @layer base so Tailwind utilities
-   can still override them
+   BASE STYLES
    ===================================================== */
 @layer base {
   *,
@@ -61,8 +60,8 @@
 
   body {
     font-family: "Inter", system-ui, -apple-system, sans-serif;
-    background-color: #0a0f1e;
-    color: #f1f5f9;
+    background-color: #ffffff;
+    color: #111827;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -79,10 +78,7 @@
 }
 
 /* =====================================================
-   COMPONENTS — multi-property reusable classes.
-   In Tailwind v4, put these in @layer components so
-   Tailwind utility classes (text-sm, py-2 …) can
-   override individual properties when needed.
+   COMPONENTS
    ===================================================== */
 @layer components {
 
@@ -96,29 +92,30 @@
     padding-right: 24px;
   }
 
-  /* ----- Glass Header ----- */
+  /* ----- White Header (used on scroll and always) ----- */
   .glass-header {
-    background-color: rgba(10, 15, 30, 0.85);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 1px solid #E5E7EB;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
   }
 
   /* ----- Cards ----- */
   .card-premium {
-    background-color: #111827;
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    background-color: #ffffff;
+    border: 1px solid #E5E7EB;
     border-radius: 16px;
     padding: 24px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 16px rgba(0, 0, 0, 0.06);
     transition: all 200ms ease-out;
   }
 
   .card-premium:hover {
-    border-color: rgba(212, 175, 55, 0.25);
+    border-color: rgba(212, 175, 55, 0.4);
     box-shadow:
-      0 0 0 1px rgba(212, 175, 55, 0.12),
-      0 16px 48px rgba(0, 0, 0, 0.4);
+      0 0 0 1px rgba(212, 175, 55, 0.15),
+      0 8px 32px rgba(0, 0, 0, 0.1);
     transform: translateY(-4px);
   }
 
@@ -129,7 +126,7 @@
     justify-content: center;
     gap: 8px;
     background: linear-gradient(135deg, #d4af37, #f0d060);
-    color: #0a0f1e;
+    color: #111827;
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 0.02em;
@@ -137,14 +134,15 @@
     border-radius: 8px;
     border: none;
     cursor: pointer;
-    transition: box-shadow 150ms ease-out, opacity 150ms ease-out;
+    transition: box-shadow 150ms ease-out, opacity 150ms ease-out, transform 150ms ease-out;
     text-decoration: none;
     white-space: nowrap;
     line-height: 1;
   }
 
   .btn-primary:hover {
-    box-shadow: 0 0 24px rgba(212, 175, 55, 0.45);
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+    transform: translateY(-1px);
   }
 
   .btn-primary:disabled {
@@ -163,7 +161,7 @@
     font-weight: 500;
     padding: 11px 27px;
     border-radius: 8px;
-    border: 1px solid rgba(212, 175, 55, 0.4);
+    border: 1px solid rgba(212, 175, 55, 0.5);
     cursor: pointer;
     transition: all 150ms ease-out;
     text-decoration: none;
@@ -173,7 +171,8 @@
 
   .btn-secondary:hover {
     border-color: #d4af37;
-    background-color: rgba(212, 175, 55, 0.08);
+    background-color: rgba(212, 175, 55, 0.06);
+    transform: translateY(-1px);
   }
 
   .btn-ghost {
@@ -182,7 +181,7 @@
     justify-content: center;
     gap: 8px;
     background: transparent;
-    color: #94a3b8;
+    color: #6B7280;
     font-size: 15px;
     font-weight: 500;
     padding: 10px 16px;
@@ -194,41 +193,42 @@
   }
 
   .btn-ghost:hover {
-    color: #f1f5f9;
-    background-color: rgba(255, 255, 255, 0.05);
+    color: #111827;
+    background-color: #F3F4F6;
   }
 
   /* ----- Form Inputs ----- */
   .input-field {
     width: 100%;
-    background-color: #1a2236;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: #f1f5f9;
+    background-color: #F9FAFB;
+    border: 1px solid #D1D5DB;
+    color: #111827;
     font-size: 15px;
     font-family: inherit;
     padding: 12px 16px;
     border-radius: 10px;
     outline: none;
-    transition: border-color 150ms ease-out, box-shadow 150ms ease-out;
+    transition: border-color 150ms ease-out, box-shadow 150ms ease-out, background-color 150ms ease-out;
   }
 
   .input-field::placeholder {
-    color: #64748b;
+    color: #9CA3AF;
   }
 
   .input-field:focus {
-    border-color: rgba(212, 175, 55, 0.5);
-    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+    border-color: rgba(212, 175, 55, 0.6);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+    background-color: #ffffff;
   }
 
   .input-field.error {
-    border-color: rgba(239, 68, 68, 0.6);
+    border-color: rgba(239, 68, 68, 0.7);
     box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
   }
 
   /* ----- Text Gradient ----- */
   .text-gradient-gold {
-    background: linear-gradient(135deg, #d4af37, #f0d060);
+    background: linear-gradient(135deg, #b8960c, #d4af37);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -248,23 +248,27 @@
   }
 
   .badge-gold {
-    background-color: rgba(212, 175, 55, 0.15);
-    color: #d4af37;
+    background-color: rgba(212, 175, 55, 0.12);
+    color: #92700a;
+    border: 1px solid rgba(212, 175, 55, 0.25);
   }
 
   .badge-teal {
-    background-color: rgba(13, 148, 136, 0.15);
-    color: #14b8a6;
+    background-color: rgba(13, 148, 136, 0.1);
+    color: #0d9488;
+    border: 1px solid rgba(13, 148, 136, 0.2);
   }
 
   .badge-violet {
-    background-color: rgba(124, 58, 237, 0.15);
-    color: #a78bfa;
+    background-color: rgba(124, 58, 237, 0.08);
+    color: #7c3aed;
+    border: 1px solid rgba(124, 58, 237, 0.2);
   }
 
   .badge-slate {
-    background-color: rgba(100, 116, 139, 0.15);
-    color: #94a3b8;
+    background-color: rgba(107, 114, 128, 0.08);
+    color: #6B7280;
+    border: 1px solid rgba(107, 114, 128, 0.2);
   }
 
   /* ----- Section Padding ----- */
@@ -277,7 +281,7 @@
   .article-content h2 {
     font-size: 24px;
     font-weight: 700;
-    color: #d4af37;
+    color: #b8960c;
     margin-top: 40px;
     margin-bottom: 16px;
     line-height: 1.3;
@@ -286,7 +290,7 @@
   .article-content h3 {
     font-size: 20px;
     font-weight: 600;
-    color: #f1f5f9;
+    color: #111827;
     margin-top: 28px;
     margin-bottom: 12px;
   }
@@ -294,7 +298,7 @@
   .article-content p {
     font-size: 18px;
     line-height: 1.8;
-    color: #94a3b8;
+    color: #4B5563;
     margin-bottom: 20px;
   }
 
@@ -307,7 +311,7 @@
   .article-content ul li {
     font-size: 18px;
     line-height: 1.8;
-    color: #94a3b8;
+    color: #4B5563;
     padding-left: 28px;
     position: relative;
     margin-bottom: 10px;
@@ -323,13 +327,13 @@
   }
 
   .text-highlight {
-    color: #d4af37;
+    color: #b8960c;
     font-weight: 600;
   }
 }
 
 /* =====================================================
-   UTILITIES — single-purpose helpers
+   UTILITIES
    ===================================================== */
 @layer utilities {
   .no-scrollbar::-webkit-scrollbar {
@@ -344,7 +348,6 @@
 
 /* =====================================================
    RESPONSIVE — container padding overrides
-   (kept outside @layer so they always apply)
    ===================================================== */
 @media (min-width: 768px) {
   .container-custom {
@@ -374,12 +377,12 @@
 }
 
 /* =====================================================
-   HERO MESH GRADIENT BACKGROUND
+   HERO MESH GRADIENT — Light Version
    ===================================================== */
 .hero-mesh {
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(212, 175, 55, 0.12) 0%, transparent 55%),
-    radial-gradient(ellipse at 80% 20%, rgba(13, 148, 136, 0.09) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 85%, rgba(124, 58, 237, 0.07) 0%, transparent 50%),
-    linear-gradient(135deg, #0a0f1e 0%, #111827 50%, #0a0f1e 100%);
+    radial-gradient(ellipse at 20% 50%, rgba(212, 175, 55, 0.07) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 20%, rgba(13, 148, 136, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 85%, rgba(124, 58, 237, 0.03) 0%, transparent 50%),
+    linear-gradient(135deg, #ffffff 0%, #F8F9FB 50%, #ffffff 100%);
 }

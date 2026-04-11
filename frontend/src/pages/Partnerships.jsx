@@ -91,7 +91,7 @@ const itemVariants = {
 
 export default function Partnerships() {
   return (
-    <div className="bg-[#0a0f1e]">
+    <div className="bg-white">
       {/* Page Header */}
       <section className="relative min-h-[50vh] flex items-center hero-mesh pt-24 pb-16">
         <div className="container-custom">
@@ -103,11 +103,11 @@ export default function Partnerships() {
             <span className="badge badge-teal mb-5 inline-block">
               Investment Philosophy
             </span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#f1f5f9] leading-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#111827] leading-tight mb-6">
               Our Investment{" "}
               <span className="text-gradient-gold">Philosophy</span>
             </h1>
-            <p className="text-[#94a3b8] text-lg sm:text-xl max-w-2xl leading-relaxed">
+            <p className="text-[#6B7280] text-lg sm:text-xl max-w-2xl leading-relaxed">
               We invest in people before products. We believe the quality of a
               founding team — their depth of conviction, speed of learning, and
               ability to attract talent — is the single greatest predictor of
@@ -118,7 +118,7 @@ export default function Partnerships() {
       </section>
 
       {/* Philosophy Section */}
-      <section className="section-padding bg-[#0a0f1e]">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             {/* Left: Text */}
@@ -128,11 +128,11 @@ export default function Partnerships() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-3xl font-bold text-[#f1f5f9] mb-6">
+              <h2 className="text-3xl font-bold text-[#111827] mb-6">
                 How We Think About{" "}
                 <span className="text-gradient-gold">Capital Deployment</span>
               </h2>
-              <div className="space-y-4 text-[#94a3b8] leading-relaxed">
+              <div className="space-y-4 text-[#6B7280] leading-relaxed">
                 <p>
                   Most venture funds talk about "adding value." We prefer to
                   talk about what we actually do: show up when it matters,
@@ -169,16 +169,16 @@ export default function Partnerships() {
                   <motion.div
                     key={pillar.title}
                     variants={itemVariants}
-                    className="flex gap-4 p-5 rounded-xl border border-white/[0.06] bg-[#111827] hover:border-[rgba(212,175,55,0.2)] transition-all group"
+                    className="flex gap-4 p-5 rounded-xl border border-gray-100 bg-white hover:border-[rgba(212,175,55,0.3)] hover:shadow-sm transition-all group"
                   >
                     <div className="w-10 h-10 rounded-lg bg-[rgba(212,175,55,0.1)] flex items-center justify-center flex-shrink-0 group-hover:bg-[rgba(212,175,55,0.15)] transition-colors">
                       <Icon size={18} className="text-[#d4af37]" />
                     </div>
                     <div>
-                      <h3 className="text-[#f1f5f9] font-semibold text-sm mb-1">
+                      <h3 className="text-[#111827] font-semibold text-sm mb-1">
                         {pillar.title}
                       </h3>
-                      <p className="text-[#94a3b8] text-sm leading-relaxed">
+                      <p className="text-[#6B7280] text-sm leading-relaxed">
                         {pillar.description}
                       </p>
                     </div>
@@ -191,7 +191,7 @@ export default function Partnerships() {
       </section>
 
       {/* Sectors We Back */}
-      <section className="section-padding bg-[#0f172a]">
+      <section className="section-padding bg-[#F8F9FB]">
         <div className="container-custom">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -203,10 +203,10 @@ export default function Partnerships() {
             <p className="text-[#d4af37] text-sm font-semibold uppercase tracking-widest mb-3">
               Where We Play
             </p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-[#f1f5f9] mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] mb-4">
               Sectors We Back
             </h2>
-            <p className="text-[#94a3b8] max-w-xl mx-auto">
+            <p className="text-[#6B7280] max-w-xl mx-auto">
               We concentrate our portfolio in high-conviction sectors where we
               have deep pattern recognition, networks, and genuine operator
               experience.
@@ -229,12 +229,12 @@ export default function Partnerships() {
                   className="card-premium group cursor-default"
                 >
                   <div className="w-12 h-12 rounded-xl bg-[rgba(13,148,136,0.1)] flex items-center justify-center mb-4 group-hover:bg-[rgba(13,148,136,0.15)] transition-colors">
-                    <Icon size={22} className="text-[#14b8a6]" />
+                    <Icon size={22} className="text-[#0d9488]" />
                   </div>
-                  <h3 className="text-[#f1f5f9] font-semibold text-lg mb-2">
+                  <h3 className="text-[#111827] font-semibold text-lg mb-2">
                     {sector.name}
                   </h3>
-                  <p className="text-[#94a3b8] text-sm leading-relaxed">
+                  <p className="text-[#6B7280] text-sm leading-relaxed">
                     {sector.description}
                   </p>
                 </motion.div>
@@ -245,7 +245,7 @@ export default function Partnerships() {
       </section>
 
       {/* CTA Strip */}
-      <section className="py-16 bg-[#0a0f1e]">
+      <section className="py-16 bg-white">
         <div className="container-custom text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -253,10 +253,10 @@ export default function Partnerships() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#f1f5f9] mb-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#111827] mb-4">
               Building in one of these sectors?
             </h2>
-            <p className="text-[#94a3b8] mb-8">
+            <p className="text-[#6B7280] mb-8">
               We'd love to learn about what you're working on.
             </p>
             <motion.a

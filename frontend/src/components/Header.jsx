@@ -28,8 +28,8 @@ export default function Header() {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled ? "glass-header" : "bg-transparent"
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white border-b border-[#E5E7EB]",
+        isScrolled ? "shadow-sm" : "shadow-none"
       )}
     >
       <div className="container-custom">
@@ -42,9 +42,9 @@ export default function Header() {
           >
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#d4af37] to-[#f0d060] flex items-center justify-center">
-                <span className="text-[#0a0f1e] font-bold text-sm">TR</span>
+                <span className="text-[#111827] font-bold text-sm">TR</span>
               </div>
-              <span className="text-[#f1f5f9] font-semibold text-lg tracking-tight">
+              <span className="text-[#111827] font-semibold text-lg tracking-tight">
                 TR Capital
               </span>
             </div>
@@ -61,8 +61,8 @@ export default function Header() {
                   cn(
                     "px-4 py-2 rounded-lg text-sm font-medium transition-all duration-150",
                     isActive
-                      ? "text-[#d4af37]"
-                      : "text-[#94a3b8] hover:text-[#d4af37] hover:bg-white/5"
+                      ? "text-[#d4af37] bg-[rgba(212,175,55,0.06)]"
+                      : "text-[#6B7280] hover:text-[#111827] hover:bg-gray-50"
                   )
                 }
               >
@@ -80,7 +80,7 @@ export default function Header() {
 
           {/* Mobile Hamburger */}
           <button
-            className="md:hidden flex items-center justify-center w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 transition-colors text-[#94a3b8] hover:text-[#f1f5f9]"
+            className="md:hidden flex items-center justify-center w-10 h-10 rounded-lg bg-gray-100 hover:bg-gray-200 transition-colors text-[#6B7280] hover:text-[#111827]"
             onClick={() => setIsMobileMenuOpen((prev) => !prev)}
             aria-label="Toggle menu"
           >
@@ -97,7 +97,7 @@ export default function Header() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="md:hidden overflow-hidden border-t border-white/[0.08] bg-[rgba(10,15,30,0.95)] backdrop-blur-xl"
+            className="md:hidden overflow-hidden border-t border-[#E5E7EB] bg-white"
           >
             <div className="container-custom py-4 flex flex-col gap-1">
               {navLinks.map((link) => (
@@ -110,8 +110,8 @@ export default function Header() {
                     cn(
                       "px-4 py-3 rounded-lg text-sm font-medium transition-all",
                       isActive
-                        ? "text-[#d4af37] bg-[rgba(212,175,55,0.08)]"
-                        : "text-[#94a3b8] hover:text-[#f1f5f9] hover:bg-white/5"
+                        ? "text-[#d4af37] bg-[rgba(212,175,55,0.06)]"
+                        : "text-[#6B7280] hover:text-[#111827] hover:bg-gray-50"
                     )
                   }
                 >

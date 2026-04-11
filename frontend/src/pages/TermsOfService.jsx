@@ -90,7 +90,7 @@ We will respond to your inquiry within 15 business days.`,
 
 export default function TermsOfService() {
   return (
-    <div className="bg-[#0a0f1e] min-h-screen">
+    <div className="bg-white min-h-screen">
       {/* Header */}
       <section className="relative hero-mesh pt-24 pb-12">
         <div className="container-custom">
@@ -101,14 +101,14 @@ export default function TermsOfService() {
           >
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-[rgba(13,148,136,0.1)] flex items-center justify-center">
-                <FileText size={20} className="text-[#14b8a6]" />
+                <FileText size={20} className="text-[#0d9488]" />
               </div>
               <span className="badge badge-teal">Legal</span>
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9] mb-4">
+            <h1 className="text-4xl sm:text-5xl font-bold text-[#111827] mb-4">
               Terms of Service
             </h1>
-            <p className="text-[#94a3b8] text-sm">
+            <p className="text-[#9CA3AF] text-sm">
               Effective Date: January 1, 2024 · Last Updated: April 10, 2026
             </p>
           </motion.div>
@@ -123,7 +123,7 @@ export default function TermsOfService() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="p-5 rounded-xl bg-[#111827] border border-white/[0.06] mb-10 text-[#94a3b8] text-sm leading-relaxed"
+              className="p-5 rounded-xl bg-[#F8F9FB] border border-[#E5E7EB] mb-10 text-[#6B7280] text-sm leading-relaxed"
             >
               Please read these Terms of Service carefully before using the TR
               Capital website. These terms govern your use of our website and
@@ -138,12 +138,12 @@ export default function TermsOfService() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: 0.1 + idx * 0.03 }}
-                  className="border-b border-white/[0.06] pb-8 last:border-0"
+                  className="border-b border-[#E5E7EB] pb-8 last:border-0"
                 >
-                  <h2 className="text-[#f1f5f9] font-semibold text-lg mb-3">
+                  <h2 className="text-[#111827] font-semibold text-lg mb-3">
                     {section.title}
                   </h2>
-                  <div className="text-[#94a3b8] text-sm leading-relaxed whitespace-pre-line">
+                  <div className="text-[#6B7280] text-sm leading-relaxed whitespace-pre-line">
                     {section.content}
                   </div>
                 </motion.div>
@@ -154,7 +154,7 @@ export default function TermsOfService() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.4, delay: 0.5 }}
-              className="mt-12 pt-8 border-t border-white/[0.06] flex gap-4"
+              className="mt-12 pt-8 border-t border-[#E5E7EB] flex gap-4"
             >
               <Link to="/privacy-policy" className="btn-secondary text-sm">
                 Privacy Policy

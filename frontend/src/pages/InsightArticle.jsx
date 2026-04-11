@@ -21,12 +21,12 @@ export default function InsightArticle() {
 
   if (!article) {
     return (
-      <div className="bg-[#0a0f1e] min-h-screen flex items-center justify-center">
+      <div className="bg-white min-h-screen flex items-center justify-center">
         <div className="text-center px-6">
-          <h1 className="text-3xl font-bold text-[#f1f5f9] mb-4">
+          <h1 className="text-3xl font-bold text-[#111827] mb-4">
             Article not found.
           </h1>
-          <p className="text-[#94a3b8] mb-8">
+          <p className="text-[#6B7280] mb-8">
             The article you're looking for doesn't exist or may have been
             removed.
           </p>
@@ -40,7 +40,7 @@ export default function InsightArticle() {
   }
 
   return (
-    <div className="bg-[#0a0f1e] min-h-screen">
+    <div className="bg-white min-h-screen">
       <div className="container-custom pt-28 pb-20">
         {/* Back Link */}
         <motion.div
@@ -50,7 +50,7 @@ export default function InsightArticle() {
         >
           <Link
             to="/insights"
-            className="inline-flex items-center gap-2 text-[#94a3b8] hover:text-[#d4af37] text-sm font-medium transition-colors mb-10 group"
+            className="inline-flex items-center gap-2 text-[#6B7280] hover:text-[#d4af37] text-sm font-medium transition-colors mb-10 group"
           >
             <ArrowLeft
               size={15}
@@ -74,11 +74,11 @@ export default function InsightArticle() {
               {article.tag}
             </span>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#f1f5f9] mb-5 leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] mb-5 leading-tight">
               {article.title}
             </h1>
 
-            <div className="flex items-center gap-5 text-[#64748b] text-sm">
+            <div className="flex items-center gap-5 text-[#9CA3AF] text-sm">
               <div className="flex items-center gap-2">
                 <Calendar size={14} />
                 <span>{article.date}</span>
@@ -95,7 +95,7 @@ export default function InsightArticle() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="mb-10 rounded-2xl overflow-hidden h-[400px]"
+            className="mb-10 rounded-2xl overflow-hidden h-[400px] border border-[#E5E7EB]"
           >
             <img
               src={article.image}
@@ -109,7 +109,7 @@ export default function InsightArticle() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-[#94a3b8] text-xl leading-relaxed mb-10 font-medium border-l-4 border-[#d4af37] pl-5"
+            className="text-[#4B5563] text-xl leading-relaxed mb-10 font-medium border-l-4 border-[#d4af37] pl-5"
           >
             {article.excerpt}
           </motion.p>
@@ -128,7 +128,7 @@ export default function InsightArticle() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-16 pt-10 border-t border-white/[0.06]"
+            className="mt-16 pt-10 border-t border-gray-100"
           >
             <Link
               to="/insights"
@@ -142,7 +142,7 @@ export default function InsightArticle() {
       </div>
 
       {/* Newsletter CTA */}
-      <section className="section-padding bg-[#0f172a]">
+      <section className="section-padding bg-[#F8F9FB]">
         <div className="container-custom">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -154,10 +154,10 @@ export default function InsightArticle() {
             <div className="w-12 h-12 rounded-full bg-[rgba(212,175,55,0.1)] flex items-center justify-center mx-auto mb-5">
               <Mail size={22} className="text-[#d4af37]" />
             </div>
-            <h2 className="text-2xl font-bold text-[#f1f5f9] mb-3">
+            <h2 className="text-2xl font-bold text-[#111827] mb-3">
               Stay Ahead of the Market
             </h2>
-            <p className="text-[#94a3b8] mb-6">
+            <p className="text-[#6B7280] mb-6">
               Get TR Capital's research delivered to your inbox. No spam.
             </p>
             <form

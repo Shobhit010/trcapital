@@ -31,7 +31,7 @@ export default function Insights() {
   const [email, setEmail] = useState("");
 
   return (
-    <div className="bg-[#0a0f1e]">
+    <div className="bg-white">
       {/* Page Header */}
       <section className="relative min-h-[40vh] flex items-end hero-mesh pt-24 pb-12">
         <div className="container-custom">
@@ -41,10 +41,10 @@ export default function Insights() {
             transition={{ duration: 0.6 }}
           >
             <span className="badge badge-teal mb-5 inline-block">Research</span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#f1f5f9] mb-4">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#111827] mb-4">
               TR Capital <span className="text-gradient-gold">Research</span>
             </h1>
-            <p className="text-[#94a3b8] text-lg max-w-xl">
+            <p className="text-[#6B7280] text-lg max-w-xl">
               Insights on markets, technology, and the companies we back.
               Written for founders and investors thinking about what's next.
             </p>
@@ -57,10 +57,10 @@ export default function Insights() {
         <div className="container-custom">
           {insightsData.length === 0 ? (
             <div className="text-center py-20">
-              <p className="text-[#94a3b8] text-lg mb-4">
+              <p className="text-[#6B7280] text-lg mb-4">
                 Research articles coming soon.
               </p>
-              <p className="text-[#64748b] text-sm">
+              <p className="text-[#9CA3AF] text-sm">
                 Subscribe to our newsletter to be notified when we publish.
               </p>
             </div>
@@ -97,16 +97,16 @@ export default function Insights() {
                         </span>
                       </div>
 
-                      <h2 className="text-[#f1f5f9] font-semibold text-lg leading-snug mb-2 line-clamp-2 group-hover:text-[#d4af37] transition-colors flex-shrink-0">
+                      <h2 className="text-[#111827] font-semibold text-lg leading-snug mb-2 line-clamp-2 group-hover:text-[#d4af37] transition-colors flex-shrink-0">
                         {article.title}
                       </h2>
 
-                      <p className="text-[#64748b] text-sm leading-relaxed line-clamp-3 flex-1 mb-4">
+                      <p className="text-[#9CA3AF] text-sm leading-relaxed line-clamp-3 flex-1 mb-4">
                         {article.excerpt}
                       </p>
 
-                      <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/[0.06]">
-                        <div className="flex items-center gap-2 text-[#64748b] text-xs">
+                      <div className="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                        <div className="flex items-center gap-2 text-[#9CA3AF] text-xs">
                           <span>{article.date}</span>
                           <span>·</span>
                           <span>{article.readTime}</span>
@@ -126,7 +126,7 @@ export default function Insights() {
       </section>
 
       {/* Newsletter CTA */}
-      <section className="section-padding bg-[#0f172a]">
+      <section className="section-padding bg-[#F8F9FB]">
         <div className="container-custom">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -138,10 +138,10 @@ export default function Insights() {
             <div className="w-12 h-12 rounded-full bg-[rgba(212,175,55,0.1)] flex items-center justify-center mx-auto mb-5">
               <Mail size={22} className="text-[#d4af37]" />
             </div>
-            <h2 className="text-3xl font-bold text-[#f1f5f9] mb-3">
+            <h2 className="text-3xl font-bold text-[#111827] mb-3">
               Stay Ahead of the Market
             </h2>
-            <p className="text-[#94a3b8] mb-8">
+            <p className="text-[#6B7280] mb-8">
               Get TR Capital's research and insights delivered to your inbox.
               No spam. Unsubscribe any time.
             </p>
@@ -165,11 +165,11 @@ export default function Insights() {
                 Subscribe
               </motion.button>
             </form>
-            <p className="text-[#64748b] text-xs mt-3">
+            <p className="text-[#9CA3AF] text-xs mt-3">
               By subscribing, you agree to our{" "}
               <Link
                 to="/privacy-policy"
-                className="text-[#94a3b8] hover:text-[#d4af37] underline transition-colors"
+                className="text-[#6B7280] hover:text-[#d4af37] underline transition-colors"
               >
                 Privacy Policy
               </Link>
